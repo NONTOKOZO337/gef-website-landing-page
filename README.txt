@@ -6,13 +6,13 @@ Folder structure:
 - style.css
 - script.js
 - assets/
-    - hero-gef.jpg          <-- add your hero image
-    - gallery-1.jpg         <-- add gallery image
+    - hero-gef.jpg          
+    - gallery-1.jpg         
     - gallery-2.jpg
     - gallery-3.jpg
     - gallery-4.jpg
 - resources/
-    - imageUPopsPops.pdf    <-- put the UPOPs brochure here
+    - imageUPopsPops.pdf    
 
 Open index.html in VS Code with Live Server.
 
